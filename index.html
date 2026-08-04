@@ -1,59 +1,62 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
+
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <title>A Place Called Us</title>
 
-    <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Caveat:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Caveat:wght@400;700&display=swap" rel="stylesheet">
 
     <link rel="stylesheet" href="style.css">
+
 </head>
 
 <body>
 
-    <div class="background"></div>
+<div class="background"></div>
 
-    <div class="container">
+<div class="container">
 
-        <div id="welcomeScreen" class="welcome-screen">
+    <p class="moon">☾</p>
+
+    <h1>A Place Called Us</h1>
+
+    <p class="quote">
+        Some places exist on maps.
+        <br>
+        Some exist in people's hearts.
+    </p>
+
+    <div class="password-box">
+
+        <input
+            type="password"
+            id="password"
+            placeholder="Our little secret..."
+        >
+
+        <button id="unlockButton">
+            Enter our little world →
+        </button>
+
+    </div>
+
+</div>
+
+<div id="welcomeScreen" class="welcome-screen">
 
     <h2>Welcome home, Baba.</h2>
 
-    </div>
-        
-        <p class="moon">☾</p>
+</div>
 
-        <h1>A Place Called Us</h1>
-
-        <p class="quote">
-            Some places exist on maps.
-            <br>
-            Some exist in people's hearts.
-        </p>
-
-        <div class="password-box">
-
-            <input
-                type="password"
-                id="password"
-                placeholder="Our little secret..."
-            >
-
-            <button id="unlockButton">
-                ♡ Unlock ♡
-            </button>
-
-        </div>
-
-    </div>
-
-    <script src="script.js"></script>
+<script src="script.js"></script>
 
 </body>
+
 </html>
