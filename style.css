@@ -10,6 +10,7 @@ body {
     font-family: "Cormorant Garamond", serif;
     height: 100vh;
     overflow: hidden;
+    transition: opacity 0.8s ease;
 }
 
 .background{
