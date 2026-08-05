@@ -1,6 +1,7 @@
 const passwordInput = document.getElementById("password");
 const unlockButton = document.getElementById("unlockButton");
 const welcomeScreen = document.getElementById("welcomeScreen");
+const container = document.querySelector(".container");
 
 const correctPassword = "081929";
 
@@ -16,17 +17,11 @@ function unlock() {
 
     if (passwordInput.value === correctPassword) {
 
-        document.querySelector(".container").style.opacity = "0";
+        container.style.display = "none";
 
-        setTimeout(() => {
+        welcomeScreen.classList.add("show");
 
-            welcomeScreen.classList.add("show");
-
-        }, 600);
-
-    }
-
-    else {
+    } else {
 
         passwordInput.animate([
             { transform: "translateX(0px)" },
