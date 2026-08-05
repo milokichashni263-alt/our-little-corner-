@@ -1,142 +1,53 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Place Called Us</title>
 
-<title>A Place Called Us</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Caveat:wght@400;700&display=swap" rel="stylesheet">
 
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&family=Caveat:wght@400;700&display=swap" rel="stylesheet">
-
-<link rel="stylesheet" href="style.css">
-
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-<div class="background"></div>
+    <div class="background"></div>
 
-<!-- PASSWORD PAGE -->
+    <div class="container">
 
-<section id="passwordPage" class="page active">
+        <p class="moon">☾</p>
 
-<div class="container">
+        <h1>A Place Called Us</h1>
 
-<p class="moon">☾</p>
+        <p class="quote">
+            Some places exist on maps.
+            <br>
+            Some exist in people's hearts.
+        </p>
 
-<h1>A Place Called Us</h1>
+        <div class="password-box">
 
-<p class="quote">
+            <input
+                type="password"
+                id="password"
+                placeholder="Our little secret..."
+            >
 
-Some places exist on maps.
+            <button id="unlockButton">
+                ♡ Unlock ♡
+            </button>
 
-<br><br>
+        </div>
 
-Some exist in people's hearts.
+    </div>
 
-</p>
-
-<div class="password-box">
-
-<input
-type="password"
-id="password"
-placeholder="Our little secret..."
->
-
-<button id="unlockButton">
-
-Enter our little world →
-
-</button>
-
-</div>
-
-</div>
-
-</section>
-
-<!-- WELCOME -->
-
-<section id="welcomePage" class="page">
-
-<div class="welcome">
-
-<h2>
-
-Welcome home,
-
-<br>
-
-Baba.
-
-</h2>
-
-</div>
-
-</section>
-
-<!-- HOME -->
-
-<section id="homePage" class="page">
-
-<div class="hero-overlay"></div>
-
-<img
-src="hero.jpg.png"
-class="hero-image"
-alt="Our Photo"
->
-
-<div class="hero-content">
-
-<p class="mini">
-
-For Humpty,
-
-<br>
-
-from your Malai.
-
-</p>
-
-<h1>
-
-A Place Called Us
-
-</h1>
-
-<p class="hero-text">
-
-Sometimes,
-
-<br>
-
-people become places.
-
-<br><br>
-
-The kind you never want to leave.
-
-</p>
-
-<button id="storyButton">
-
-Begin Our Story →
-
-</button>
-
-</div>
-
-</section>
-
-<script src="script.js"></script>
+    <script src="script.js"></script>
 
 </body>
-
 </html>
